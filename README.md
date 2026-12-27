@@ -1,8 +1,8 @@
-# B 站、小红书和抖音的钉钉与飞书皮肤
+# B 站、小红书和抖音的钉钉、飞书、企业微信与微信皮肤
 
-把 B 站、小红书 / rednote 或抖音网页显示为钉钉或飞书聊天窗口。选择网站和外观，每款皮肤都可独立安装为 Chrome 扩展或 Tampermonkey 脚本。
+把 B 站、小红书 / rednote 或抖音网页显示为钉钉、飞书、企业微信或微信聊天窗口。选择网站和外观，每款皮肤都可独立安装为 Chrome 扩展或 Tampermonkey 脚本。
 
-**4.13.9 · 浏览器用户脚本 / Chrome 扩展 · 无需服务器 · MIT**
+**4.13.9 原有六款 + 4.14.0 新增企业微信 / 微信六款 · 浏览器用户脚本 / Chrome 扩展 · 无需服务器 · MIT**
 
 每款皮肤固定显示安装时选定的外观。要换同一网站的另一款皮肤，停用当前皮肤，再启用另一款并刷新。同一网站的两款皮肤共用站点适配和功能，并在同一浏览器、同一域名下共享本地会话、头像、草稿和工作区。B 站录屏群在 BiliDing 和 BiliShu 中都可以使用。
 
@@ -18,6 +18,23 @@
 [安装助手](安装助手.html) · [更新记录](CHANGELOG.md) · [SHA-256 校验](SHA256SUMS.txt) · [图文教程](https://mp.weixin.qq.com/s/1Ep2xuzK-UG220Us9fC6Zg)
 
 > 旧安装链接 [`bilishu.user.js`](bilishu.user.js) 继续保留，内容与 `bilifeishu.user.js` 相同。新版脚本的名称和 namespace 已变更，从 0.6.x 升级时请按下文「使用 Tampermonkey」重新安装，并停用旧脚本。
+
+## 新增：企业微信与微信皮肤（4.14.0）
+
+新增三组「企业微信 / 微信」外观，共六款。它们沿用原脚本的站点适配、视频评论、关注更新、本地会话和工作区功能，并补充了企业微信蓝灰三栏、微信图标导航与绿色气泡、深浅色适配及品牌图标。
+
+| 皮肤 | Tampermonkey 脚本 | Chrome 扩展 ZIP |
+| --- | --- | --- |
+| BiliWeCom · B站企业微信皮肤 | [`biliwecom.user.js`](wecom-wechat-v4.14.0/biliwecom.user.js) | [`biliwecom-chrome-v4.14.0.zip`](wecom-wechat-v4.14.0/biliwecom-chrome-v4.14.0.zip) |
+| BiliWeChat · B站微信皮肤 | [`biliwechat.user.js`](wecom-wechat-v4.14.0/biliwechat.user.js) | [`biliwechat-chrome-v4.14.0.zip`](wecom-wechat-v4.14.0/biliwechat-chrome-v4.14.0.zip) |
+| RedWeCom · 小红书企业微信皮肤 | [`redwecom.user.js`](wecom-wechat-v4.14.0/redwecom.user.js) | [`redwecom-chrome-v4.14.0.zip`](wecom-wechat-v4.14.0/redwecom-chrome-v4.14.0.zip) |
+| RedWeChat · 小红书微信皮肤 | [`redwechat.user.js`](wecom-wechat-v4.14.0/redwechat.user.js) | [`redwechat-chrome-v4.14.0.zip`](wecom-wechat-v4.14.0/redwechat-chrome-v4.14.0.zip) |
+| DouWeCom · 抖音企业微信皮肤 | [`douwecom.user.js`](wecom-wechat-v4.14.0/douwecom.user.js) | [`douwecom-chrome-v4.14.0.zip`](wecom-wechat-v4.14.0/douwecom-chrome-v4.14.0.zip) |
+| DouWeChat · 抖音微信皮肤 | [`douwechat.user.js`](wecom-wechat-v4.14.0/douwechat.user.js) | [`douwechat-chrome-v4.14.0.zip`](wecom-wechat-v4.14.0/douwechat-chrome-v4.14.0.zip) |
+
+[安装助手（企业微信 / 微信）](wecom-wechat-v4.14.0/安装助手.html) · [新增版说明与验证范围](wecom-wechat-v4.14.0/README.md) · [可复现外观层](wecom-wechat-v4.14.0/overlay/build_variants.py)
+
+企业微信 / 微信版本与原有钉钉 / 飞书版本共用同站点本地存储；同一网站只启用一款皮肤，安装前先停用其他换肤脚本或扩展。
 
 ## 效果展示
 

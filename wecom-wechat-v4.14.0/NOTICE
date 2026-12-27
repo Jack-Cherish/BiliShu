@@ -1,0 +1,83 @@
+This repository contains six unofficial browser skins. BiliDing and BiliShu
+are for Bilibili, RedDing and RedShu are for Xiaohongshu/rednote, and DouDing
+and DouShu are for Douyin. The skins are unaffiliated with those platforms,
+DingTalk and Feishu.
+Platform names and marks remain the property of their respective rights holders.
+本项目为非官方作品。平台及皮肤名称和标识属于各自权利人。
+
+Derived from BiliShu by Jack-Cherish:
+https://github.com/Jack-Cherish/BiliShu
+Pinned commit: da8b9722a778c94440e826a02559c8da3692b546
+Original userscript version: 0.6.1
+The original script declares @license MIT and embeds the MIT license.
+
+The upstream BiliShu was adapted from czm15053/linuxdo-idea-ui (xhs/ + x/ video styles):
+https://github.com/czm15053/linuxdo-idea-ui
+Ancestor commit recorded by BiliShu: 88653fc24432f6dfc61b26d488afc74f05eb230c
+Copyright (c) 2026 czm15053. MIT license retained in vendor/ and both Bilibili
+userscripts.
+
+BiliDing additions: Copyright (c) 2026 BiliDing contributors, MIT.
+See LICENSE for the full license text, vendor/upstream.json for integrity metadata,
+and docs/architecture.md for an explanation of local modifications.
+
+RedDing / DouDing additions: Copyright (c) 2026 BiliDing contributors, MIT.
+The shared desktop shell follows the same BiliShu / linuxdo-idea-ui source chain.
+The new DOM adapters refer to the ancestor project's XHS DOM structure and
+observed platform markup; the full upstream XHS script was not copied. They use
+a separate DOM-only runtime and do not bundle the Bilibili-specific API code.
+Original attribution and the MIT license remain applicable to shared derivatives.
+
+assets/dingtalk.webp was provided by the project owner as a visual reference and
+brand identifier. DingTalk branding belongs to its respective rights holder;
+the MIT license for project code does not grant ownership of third-party marks.
+Private reference screenshots are excluded from the public source distribution.
+
+Creator Studio additions (2026-11-06): conversation scripts and fictional roster
+are original BiliDing contributor work. assets/studio-avatars.webp is an original
+AI-generated portrait sheet; its prompt and encoding provenance are recorded in
+assets/studio-avatars.prompt.md. It contains fictional portraits, not private
+reference photographs. These new project assets are distributed with this project.
+
+4.1 contact assets: Jack's image was supplied by the project owner and is used
+unchanged under that project-use authorization; it is not relicensed as original
+BiliDing artwork. Public-domain and CC0 photographs/prints, their authors and
+source pages are recorded in assets/studio/SOURCES.md and avatars.json. New group
+SVG identities are original project artwork under MIT.
+The Humanizer-zh skill was installed as an editing aid; its source is
+https://github.com/op7418/Humanizer-zh and its files are not bundled as runtime code.
+
+4.1.2: the Feiyu-chan portrait is supplied by the project owner for the requested
+project use, resized/re-encoded without semantic edits. Its source hash and
+encoding are recorded in assets/studio/SOURCES.md. fish-family.svg is project
+vector artwork based on the owner's supplied scene reference. Private chat
+reference screenshots are not included in the distribution.
+
+4.1.3: claude-lady.png is the project owner's supplied Claude character portrait,
+copied unchanged for the requested project use. Its source and SHA-256 are recorded
+in assets/studio/SOURCES.md; it is not relicensed as original project artwork.
+
+4.2: sam-altman.png is the project owner's supplied portrait for the Sam story
+character, copied unchanged for the requested project use. Its source and SHA-256
+are recorded in assets/studio/SOURCES.md. The previous sam-wave.webp remains a
+historical asset and is no longer embedded in runtime scripts.
+
+4.10.24: jensen-huang.png is the project owner's supplied portrait for the Jensen
+Huang story character. The asset preserves the original bytes. The source and
+SHA-256 appear in assets/studio/SOURCES.md.
+
+4.3 sticker selection: eight third-party meme images are sourced from the
+ChineseBQB collection at commit 85f369bb520c44147c7bfc7ee1abf77cface46d1.
+Original bytes, source URLs, hashes and rights notes are in
+assets/reactions/BQB-SOURCES.md and catalog.json. These images are NOT relicensed
+under this project's MIT license.
+
+4.5 local sticker selection:32 original files (28JPEG,4GIF) were supplied by the
+project owner from the folder named 表情包大杂烩 and authorized for project use.
+Original filenames, copied-byte hashes, selection details and rights notes are in
+assets/reactions/LOCAL-SOURCES.md and catalog.json. These third-party images are
+not claimed as original project artwork or relicensed under the code's MIT license.
+
+4.10.6 uses four more images from the same owner-supplied folder in place of
+the original cat reaction SVGs. The source files and any encoding changes are
+listed in assets/reactions/LOCAL-SOURCES.md and catalog.json.

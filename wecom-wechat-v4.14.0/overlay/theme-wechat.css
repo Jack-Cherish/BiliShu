@@ -1,0 +1,686 @@
+/* WeChat desktop skin layered over the maintained DingTalk shell. */
+html.im-theme[data-xim-skin="dingtalk"] {
+  --dd-frame: #ececec;
+  --dd-surface: #ffffff;
+  --dd-text: #191919;
+  --dd-muted: #8b8b8b;
+  --dd-line: #dedede;
+  --dd-hover: #e8e8e8;
+  --dd-selected: #d7d7d7;
+  --dd-blue: #07c160;
+  --im-bg: #f7f7f7 !important;
+  --im-chat-bg: #f5f5f5 !important;
+  --im-text: #191919 !important;
+  --im-text-2: #5c5c5c !important;
+  --im-text-3: #929292 !important;
+  --im-border: #dedede !important;
+  --im-blue: #07c160 !important;
+  --im-accent: #07c160 !important;
+  --im-rail-bg: #ededed !important;
+  --im-list-bg: #f7f7f7 !important;
+  --im-bubble-other: #ffffff !important;
+  --im-font: "Microsoft YaHei", "PingFang SC", "Segoe UI", sans-serif;
+  --dd-rail-width: 68px;
+  --dd-groups-width: 0px;
+  --dd-conversation-default: 312px;
+  --dd-conversation-max: max(var(--dd-conversation-default), min(376px, calc(100vw - var(--dd-rail-width) - 360px)));
+  color-scheme: light !important;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] body {
+  background: #ececec !important;
+  font-family: var(--im-font) !important;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] :is(.im-titlebar, .im-rail, .im-list-panel, .im-chat-panel, .dd-workspace, .dd-settings) {
+  font-family: var(--im-font);
+  color: var(--dd-text);
+}
+
+/* Window chrome */
+html.im-theme[data-xim-skin="dingtalk"] .im-titlebar {
+  height: 36px !important;
+  padding: 0 8px !important;
+  background: #ececec !important;
+  border-bottom: 1px solid #d7d7d7 !important;
+  box-shadow: none !important;
+  z-index: 540;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .im-titlebar .dd-app-logo {
+  width: 21px;
+  height: 21px;
+  margin-left: 4px;
+  border-radius: 5px;
+  opacity: 1;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .dd-global-search {
+  left: calc(50% - 220px) !important;
+  width: 440px !important;
+  height: 26px !important;
+  padding: 0 10px !important;
+  border: 0 !important;
+  border-radius: 5px !important;
+  background: #dadada !important;
+  box-shadow: none !important;
+  color: #777777;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .dd-global-search input {
+  width: 320px;
+  color: #333333;
+  font-size: 12px;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .im-titlebar .title-actions {
+  height: 26px;
+  padding: 0 3px;
+  border-radius: 5px;
+  background: rgba(255, 255, 255, 0.35);
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .im-titlebar .biliding-help-button,
+html.im-theme[data-xim-skin="dingtalk"] .im-titlebar .dd-color-orb {
+  display: none !important;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .im-titlebar .dd-icon-button,
+html.im-theme[data-xim-skin="dingtalk"] .im-titlebar .title-actions .dd-icon-button {
+  width: 26px;
+  height: 26px;
+  padding: 5px;
+  border-radius: 4px;
+  color: #555555;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .im-titlebar .dd-icon-button:hover {
+  background: #d4d4d4;
+  color: #111111;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .dd-window-actions {
+  gap: 4px;
+  margin-left: 9px;
+}
+
+/* Narrow icon rail */
+html.im-theme[data-xim-skin="dingtalk"] .im-rail {
+  top: 36px !important;
+  width: 68px !important;
+  padding: 8px 0 10px !important;
+  align-items: center;
+  background: #ededed !important;
+  border-right: 1px solid #d7d7d7 !important;
+  box-shadow: none !important;
+  overflow: hidden;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .dd-profile {
+  width: 48px;
+  height: 52px;
+  padding: 0;
+  justify-content: center;
+  border-radius: 6px;
+  background: transparent;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .dd-profile:hover {
+  background: #dddddd;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .dd-profile-avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 6px;
+  background: #d7d7d7;
+  box-shadow: none;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .dd-profile-info,
+html.im-theme[data-xim-skin="dingtalk"] .dd-profile > svg,
+html.im-theme[data-xim-skin="dingtalk"] .dd-nav-label {
+  display: none !important;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .dd-nav-list {
+  width: 100%;
+  max-width: none;
+  gap: 5px;
+  margin-top: 8px;
+  align-items: center;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .dd-nav-button {
+  width: 48px;
+  height: 42px;
+  min-height: 42px;
+  padding: 0;
+  justify-content: center;
+  gap: 0;
+  border-radius: 7px;
+  color: #545454;
+  font-size: 0;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .dd-nav-button > svg {
+  width: 22px;
+  height: 22px;
+  color: #5c5c5c;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .dd-nav-button:hover {
+  background: #dddddd;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .dd-nav-button.active {
+  background: #d8d8d8;
+  color: #078f49;
+  box-shadow: inset -3px 0 0 #07c160;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .dd-nav-button.active > svg {
+  color: #07c160;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .dd-task-badge,
+html.im-theme[data-xim-skin="dingtalk"] .studio-total-unread {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  min-width: 15px;
+  height: 15px;
+  padding: 0 3px;
+  border-radius: 8px;
+  background: #fa5151;
+  color: #ffffff;
+  font: 10px/15px var(--im-font);
+  box-shadow: 0 0 0 2px #ededed;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .dd-ai-search-section,
+html.im-theme[data-xim-skin="dingtalk"] .dd-passkey-hint {
+  display: none !important;
+}
+
+/* WeChat has no persistent filter column; the icon rail carries primary navigation. */
+html.im-theme[data-xim-skin="dingtalk"] [data-studio-groups] {
+  display: none !important;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .studio-list-divider {
+  display: none !important;
+}
+
+/* Conversation list */
+html.im-theme[data-xim-skin="dingtalk"] .im-list-panel {
+  left: 68px !important;
+  background: #f7f7f7 !important;
+  border-right: 1px solid #d7d7d7 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .im-list-header {
+  height: 52px !important;
+  min-height: 52px !important;
+  padding: 0 12px !important;
+  gap: 8px;
+  background: #f7f7f7 !important;
+  border-bottom: 1px solid #e3e3e3 !important;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .studio-list-heading {
+  color: #1b1b1b;
+  font-size: 0;
+  font-weight: 600;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .studio-list-heading::after {
+  content: "微信";
+  font-size: 15px;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .im-list-actions .im-icon-btn {
+  width: 28px;
+  height: 28px;
+  border-radius: 5px;
+  color: #636363;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .im-list-actions .im-icon-btn:hover {
+  background: #e4e4e4;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .im-list-body {
+  top: 52px !important;
+  padding: 2px 0 8px !important;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .im-conv {
+  height: 64px !important;
+  min-height: 64px !important;
+  padding: 8px 11px !important;
+  margin: 0 !important;
+  gap: 10px !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .im-conv:hover {
+  background: #e9e9e9 !important;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .im-conv.active {
+  background: #d9d9d9 !important;
+  box-shadow: none;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .im-conv-name {
+  color: #1a1a1a !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .im-conv-msg {
+  color: #8f8f8f !important;
+  font-size: 12px !important;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .im-conv-time {
+  color: #aaaaaa !important;
+  font-size: 11px !important;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .im-conv.active :is(.im-conv-name, .im-conv-msg, .im-conv-time) {
+  color: inherit !important;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .studio-conv-avatar-frame {
+  width: 40px;
+  height: 40px;
+  flex: 0 0 40px;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .im-conv .dd-avatar,
+html.im-theme[data-xim-skin="dingtalk"] .studio-conv-avatar-frame > .im-conv-avatar {
+  width: 40px !important;
+  height: 40px !important;
+  min-width: 40px !important;
+  border-radius: 6px !important;
+  background: #d9d9d9;
+  overflow: hidden;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .studio-group-type,
+html.im-theme[data-xim-skin="dingtalk"] .studio-colleague-tag,
+html.im-theme[data-xim-skin="dingtalk"] .studio-robot-tag,
+html.im-theme[data-xim-skin="dingtalk"] .studio-contact-status,
+html.im-theme[data-xim-skin="dingtalk"] .studio-friend-tag {
+  display: none !important;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .studio-conv-tag {
+  color: #e3543a !important;
+  font-size: 10px;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .studio-unread-badge {
+  inset-block-start: -3px;
+  inset-inline-end: -3px;
+  min-width: 17px;
+  height: 17px;
+  background: #fa5151;
+  box-shadow: 0 0 0 2px #f7f7f7;
+  font-weight: 600;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .im-conv.active .studio-unread-badge {
+  box-shadow: 0 0 0 2px #d9d9d9;
+}
+
+/* Chat pane */
+html.im-theme[data-xim-skin="dingtalk"] .im-chat-panel {
+  background: #f5f5f5 !important;
+  border-radius: 0 !important;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .im-chat-header {
+  height: 56px !important;
+  min-height: 56px !important;
+  padding: 0 15px !important;
+  background: #f5f5f5 !important;
+  border-bottom: 1px solid #dddddd !important;
+  gap: 8px;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .im-chat-avatar {
+  display: none !important;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .im-chat-title {
+  color: #1d1d1d !important;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .im-chat-sub {
+  display: none !important;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .feishu-chat-tabs,
+html.im-theme[data-xim-skin="dingtalk"] .im-chat-chips,
+html.im-theme[data-xim-skin="dingtalk"] .im-chat-tools [data-dd-chat="home"],
+html.im-theme[data-xim-skin="dingtalk"] .im-chat-tools [data-dd-chat="info"],
+html.im-theme[data-xim-skin="dingtalk"] .im-chat-tools [data-dd-chat="docs"],
+html.im-theme[data-xim-skin="dingtalk"] .im-chat-tools [data-dd-chat="more"] {
+  display: none !important;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .im-chat-tools .dd-icon-button,
+html.im-theme[data-xim-skin="dingtalk"] .im-chat-actions .im-icon-btn {
+  width: 29px;
+  height: 29px;
+  border-radius: 5px;
+  color: #5d5d5d;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .im-chat-tools .dd-icon-button:hover,
+html.im-theme[data-xim-skin="dingtalk"] .im-chat-actions .im-icon-btn:hover {
+  background: #e0e0e0;
+  color: #111111;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .im-chat-body {
+  background: #f5f5f5 !important;
+  padding: 14px 18px 16px !important;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .studio-history {
+  color: #191919;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .studio-message {
+  gap: 9px;
+  margin-bottom: 18px;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .studio-person-avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 6px;
+  background: #d7d7d7;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .studio-message-meta {
+  color: #8d8d8d;
+  font-size: 11px;
+  margin-bottom: 4px;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .studio-member-badge {
+  display: none;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .studio-message.is-self {
+  flex-direction: row-reverse;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .studio-message.is-self .studio-message-content {
+  align-items: flex-end;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .studio-message-body {
+  border-radius: 6px !important;
+  padding: 8px 11px !important;
+  background: #ffffff !important;
+  color: #191919 !important;
+  font-size: 14px !important;
+  line-height: 1.56 !important;
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.03);
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .studio-message.is-self .studio-message-body {
+  background: #95ec69 !important;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .studio-message-body::before {
+  left: -5px;
+  top: 11px;
+  width: 7px;
+  height: 9px;
+  clip-path: polygon(0 0, 100% 22%, 100% 100%, 45% 64%);
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .studio-message.is-self .studio-message-body::before {
+  right: -5px;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .studio-message.is-sticker .studio-message-body,
+html.im-theme[data-xim-skin="dingtalk"] .studio-message-body:has(> .studio-permission-card) {
+  background: transparent !important;
+  box-shadow: none;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .studio-message.is-sticker .studio-message-body::before,
+html.im-theme[data-xim-skin="dingtalk"] .studio-message-body:has(> .studio-permission-card)::before {
+  display: none;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .studio-day,
+html.im-theme[data-xim-skin="dingtalk"] .studio-unread-divider {
+  color: #999999;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .im-chat-panel .im-msg-bubble {
+  background: #ffffff !important;
+  border-radius: 6px !important;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .im-chat-panel .im-msg-me .im-msg-bubble {
+  background: #95ec69 !important;
+}
+
+/* Composer */
+html.im-theme[data-xim-skin="dingtalk"] :is(.studio-compose, .dd-demo-compose, .im-composer) {
+  padding: 0 14px 12px !important;
+  background: #f5f5f5 !important;
+  border-top: 0 !important;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .studio-group-shortcuts,
+html.im-theme[data-xim-skin="dingtalk"] .studio-direct-shortcuts,
+html.im-theme[data-xim-skin="dingtalk"] .studio-direct-hint,
+html.im-theme[data-xim-skin="dingtalk"] .studio-draft-status {
+  display: none !important;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .studio-compose-card {
+  border: 0 !important;
+  border-top: 1px solid #dddddd !important;
+  border-radius: 0 !important;
+  padding: 8px 0 4px !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .studio-compose-card textarea {
+  height: 54px;
+  color: #222222;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .studio-compose-card textarea::placeholder {
+  color: #aaaaaa;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .studio-compose-bottom {
+  min-height: 34px;
+  padding-top: 4px;
+  border-top: 0;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .studio-compose-bottom .dd-icon-button {
+  width: 30px;
+  height: 30px;
+  border-radius: 5px;
+  color: #555555;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .studio-compose-bottom .dd-icon-button:hover {
+  background: #e2e2e2;
+  color: #111111;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .studio-send {
+  min-width: 56px;
+  height: 30px;
+  border-radius: 5px !important;
+  background: #07c160 !important;
+  color: #ffffff !important;
+  box-shadow: none !important;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .studio-send:disabled {
+  background: #d4d4d4 !important;
+  color: #ffffff !important;
+}
+
+/* Dialogs and secondary pages */
+html.im-theme[data-xim-skin="dingtalk"] :is(.dd-settings, .dd-workspace) {
+  background: #f7f7f7 !important;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .dd-settings-card,
+html.im-theme[data-xim-skin="dingtalk"] .dd-docs-card,
+html.im-theme[data-xim-skin="dingtalk"] .dd-task-main,
+html.im-theme[data-xim-skin="dingtalk"] .dd-calendar-main {
+  border-color: #dedede;
+  border-radius: 6px;
+  box-shadow: none;
+}
+
+html.im-theme[data-xim-skin="dingtalk"] .dd-search-dialog {
+  border-radius: 8px;
+  border-color: #d8d8d8;
+}
+
+/* Keep Bilibili's floating promotions and stale native fallbacks out of the skin. */
+html.im-theme[data-xim-skin="dingtalk"] body :is(.palette-button-adcard, .adcard, .fixed-card-inner) {
+  display: none !important;
+}
+
+/* Dark mode */
+html.im-theme.im-dark[data-xim-skin="dingtalk"] {
+  --dd-frame: #111111;
+  --dd-surface: #191919;
+  --dd-text: #e8e8e8;
+  --dd-muted: #8d8d8d;
+  --dd-line: #2d2d2d;
+  --dd-hover: #252525;
+  --dd-selected: #303030;
+  --dd-blue: #3ddc84;
+  --im-bubble-other: #2b2b2b !important;
+  --im-rail-bg: #1e1e1e !important;
+  --im-list-bg: #191919 !important;
+  --im-chat-bg: #111111 !important;
+}
+
+html.im-theme.im-dark[data-xim-skin="dingtalk"] body {
+  background: #111111 !important;
+}
+
+html.im-theme.im-dark[data-xim-skin="dingtalk"] :is(.im-titlebar, .im-rail, .im-list-panel, .im-list-header, .im-list-body, .im-chat-header, .im-chat-body, .studio-compose) {
+  background: #191919 !important;
+  border-color: #2d2d2d !important;
+}
+
+html.im-theme.im-dark[data-xim-skin="dingtalk"] .im-rail {
+  background: #1e1e1e !important;
+}
+
+html.im-theme.im-dark[data-xim-skin="dingtalk"] .im-list-panel {
+  background: #191919 !important;
+}
+
+html.im-theme.im-dark[data-xim-skin="dingtalk"] .im-chat-panel,
+html.im-theme.im-dark[data-xim-skin="dingtalk"] .im-chat-body,
+html.im-theme.im-dark[data-xim-skin="dingtalk"] :is(.studio-compose, .dd-demo-compose, .im-composer) {
+  background: #111111 !important;
+}
+
+html.im-theme.im-dark[data-xim-skin="dingtalk"] .dd-global-search {
+  background: #2d2d2d !important;
+  color: #a0a0a0;
+}
+
+html.im-theme.im-dark[data-xim-skin="dingtalk"] .im-titlebar .dd-icon-button,
+html.im-theme.im-dark[data-xim-skin="dingtalk"] .dd-nav-button,
+html.im-theme.im-dark[data-xim-skin="dingtalk"] .dd-nav-button > svg,
+html.im-theme.im-dark[data-xim-skin="dingtalk"] .im-chat-tools .dd-icon-button,
+html.im-theme.im-dark[data-xim-skin="dingtalk"] .im-chat-actions .im-icon-btn {
+  color: #b9b9b9;
+}
+
+html.im-theme.im-dark[data-xim-skin="dingtalk"] .dd-nav-button.active {
+  background: #292929;
+  box-shadow: inset -3px 0 0 #3ddc84;
+}
+
+html.im-theme.im-dark[data-xim-skin="dingtalk"] .dd-nav-button.active > svg {
+  color: #3ddc84;
+}
+
+html.im-theme.im-dark[data-xim-skin="dingtalk"] .im-conv:hover {
+  background: #232323 !important;
+}
+
+html.im-theme.im-dark[data-xim-skin="dingtalk"] .im-conv.active {
+  background: #303030 !important;
+}
+
+html.im-theme.im-dark[data-xim-skin="dingtalk"] .im-conv-name,
+html.im-theme.im-dark[data-xim-skin="dingtalk"] .im-conv-msg,
+html.im-theme.im-dark[data-xim-skin="dingtalk"] .im-conv-time,
+html.im-theme.im-dark[data-xim-skin="dingtalk"] .im-chat-title,
+html.im-theme.im-dark[data-xim-skin="dingtalk"] .studio-list-heading {
+  color: #e5e5e5 !important;
+}
+
+html.im-theme.im-dark[data-xim-skin="dingtalk"] .studio-message-body,
+html.im-theme.im-dark[data-xim-skin="dingtalk"] .im-chat-panel .im-msg-bubble {
+  background: #2b2b2b !important;
+  color: #e8e8e8 !important;
+}
+
+html.im-theme.im-dark[data-xim-skin="dingtalk"] .studio-message.is-self .studio-message-body,
+html.im-theme.im-dark[data-xim-skin="dingtalk"] .im-chat-panel .im-msg-me .im-msg-bubble {
+  background: #3d8b4f !important;
+}
+
+@media (max-width: 900px) {
+  html.im-theme[data-xim-skin="dingtalk"] {
+    --dd-rail-width: 58px;
+    --dd-conversation-default: 248px;
+  }
+  html.im-theme[data-xim-skin="dingtalk"] .im-rail {
+    width: 58px !important;
+  }
+  html.im-theme[data-xim-skin="dingtalk"] .im-list-panel {
+    left: 58px !important;
+  }
+  html.im-theme[data-xim-skin="dingtalk"] .dd-nav-button,
+  html.im-theme[data-xim-skin="dingtalk"] .dd-profile {
+    width: 44px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.im-theme[data-xim-skin="dingtalk"] *,
+  html.im-theme[data-xim-skin="dingtalk"] *::before,
+  html.im-theme[data-xim-skin="dingtalk"] *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}
